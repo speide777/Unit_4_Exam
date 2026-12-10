@@ -1,35 +1,94 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Unit 4 Exam Review</title>
-<style>
-:root{--bg:#f5f6f4;--card:#fff;--ink:#1d2421;--mut:#5d6a64;--line:#dfe3df}
-@media(prefers-color-scheme:dark){:root{--bg:#141816;--card:#1d2321;--ink:#eef2ef;--mut:#9aa8a1;--line:#2e3834}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-main{max-width:560px;margin:0 auto;padding:32px 16px 48px}
-h1{font-size:1.7rem;margin:0 0 6px}h2{font-size:1.05rem;margin:28px 0 8px}p.sub{color:var(--mut);margin:0 0 24px}
-a.card{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:12px;padding:16px 18px;margin-bottom:14px}
-a.card:active,a.card:hover{transform:translateY(-1px);box-shadow:0 4px 14px rgba(0,0,0,.12)}
-.t{font-weight:700;font-size:1.1rem}.d{color:var(--mut);font-size:.95rem;margin-top:2px}.go{color:var(--c);font-weight:600;margin-top:8px;font-size:.95rem}
-.links a{display:block;padding:10px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;font-weight:600}
+<title>Unit 4 Exam Review</title><style>:root{--bg:#f4f5f3;--card:#fff;--ink:#1b2320;--mut:#5b6862;--line:#dde2de;--pri:#1d4e6b;--pri2:#143a50;--acc:#f58a3a;--ok:#1b7a3d;--okbg:#e6f4ea;--bad:#b3261e;--badbg:#fdeceb;--on:#fff;--chip:#eef1ee}
+@media(prefers-color-scheme:dark){:root{--bg:#121614;--card:#1b211f;--ink:#edf1ee;--mut:#9ba8a1;--line:#2c3631;--ok:#6fd08c;--okbg:#18301f;--bad:#ff8a80;--badbg:#3a1e1c;--chip:#242c28}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--pri);color:var(--on);padding:18px 16px 16px}
+header .in,main{max-width:680px;margin:0 auto}
+header h1{margin:0;font-size:1.35rem;line-height:1.2}header p{margin:4px 0 0;opacity:.85;font-size:.95rem}
+header .bar{height:4px;background:var(--acc);border-radius:2px;margin-top:12px;width:56px}
+main{padding:16px 16px 56px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+.card h2{margin:0 0 8px;font-size:1.15rem}
+.muted{color:var(--mut);font-size:.92rem}
+button,.btn{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--chip);color:var(--ink);padding:10px 16px;min-height:44px}
+button.pri{background:var(--pri);border-color:var(--pri);color:var(--on);font-weight:600}
+button.pri:disabled{opacity:.45;cursor:default}
+a.btn{display:inline-block;text-decoration:none}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+select,input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+select:focus,input:focus{outline:2px solid var(--pri);outline-offset:1px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;margin-bottom:8px;cursor:pointer}
+.opt input{margin-top:4px}.opt.on{border-color:var(--pri);background:var(--chip)}
+.links a{display:block;padding:9px 0;border-bottom:1px solid var(--line);color:var(--pri);text-decoration:none;font-weight:600}
+@media(prefers-color-scheme:dark){.links a{color:var(--acc)}}
 .links a:last-child{border-bottom:0}
-small{display:block;color:var(--mut);margin-top:22px}
-</style></head><body><main>
-<h1>Unit 4 Exam Review</h1>
-<p class="sub">Pick a version. Each one has its own data set and the same kinds of questions, so choose whichever topic you like best. The questions change each time you start.</p>
-<a class="card" style="--c:#1f3a5f" href="qba2302_unit4_college.html"><div class="t">College Life</div><div class="d">A survey of 1,006 college students: spending, housing, and getting to campus.</div><div class="go">Start review &rarr;</div></a>
-<a class="card" style="--c:#7a4a28" href="qba2302_unit4_artisanroast.html"><div class="t">The Artisan Roast</div><div class="d">1,006 customer visits at a craft coffee shop.</div><div class="go">Start review &rarr;</div></a>
-<a class="card" style="--c:#154734" href="qba2302_unit4_baylorsoccer.html"><div class="t">Baylor Bears Women's Soccer</div><div class="d">1,006 recorded training sessions for a women's soccer team.</div><div class="go">Start review &rarr;</div></a>
-<h2>Excel workbooks (one for each data set)</h2>
-<div class="links">
-<a href="unit4_workbook_college.xlsx" download>College Life workbook</a>
-<a href="unit4_workbook_artisanroast.xlsx" download>The Artisan Roast workbook</a>
-<a href="unit4_workbook_baylorsoccer.xlsx" download>Baylor Women's Soccer workbook</a></div>
-<h2>Exam materials</h2>
-<div class="links">
+.prog{display:flex;justify-content:space-between;font-size:.88rem;color:var(--mut);margin-bottom:6px}
+.pbar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-bottom:14px}.pbar i{display:block;height:100%;background:var(--pri)}
+.q h2{font-size:1.1rem;margin:0 0 8px}
+.q .intro{margin-bottom:12px}
+details.blk{border:1px solid var(--line);border-radius:10px;margin:10px 0;background:var(--bg)}
+details.blk summary{padding:10px 12px;cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.bwrap{padding:0 12px 12px}
+.vals{display:flex;flex-wrap:wrap;gap:4px 12px;max-height:210px;overflow:auto;font-variant-numeric:tabular-nums;font-size:.92rem;padding:6px 0}
+table.dt{border-collapse:collapse;font-size:.9rem;width:100%;margin:6px 0;display:block;overflow-x:auto}
+table.dt th,table.dt td{border:1px solid var(--line);padding:5px 8px;text-align:left;white-space:nowrap}
+table.dt th{background:var(--chip)}
+.copy{margin-top:6px;min-height:38px;padding:6px 12px;font-size:.9rem}
+.sec{margin:18px 0 6px;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--pri);font-weight:700;border-top:1px solid var(--line);padding-top:12px}
+@media(prefers-color-scheme:dark){.sec{color:var(--acc)}}
+.it{padding:10px 0}
+.it .lab{display:block;margin-bottom:6px;font-weight:500}
+.it .ctl{display:flex;align-items:center;gap:6px}.it .ctl span{color:var(--mut)}
+.it.ok{background:var(--okbg);border-radius:10px;padding:10px}.it.bad{background:var(--badbg);border-radius:10px;padding:10px}
+.fb{margin-top:8px;font-size:.92rem}.fb b.ok{color:var(--ok)}.fb b.bad{color:var(--bad)}
+.fb .how{color:var(--mut);margin-top:3px}
+.score{font-weight:700;padding:12px;border-radius:10px;background:var(--chip);margin:12px 0}
+.nav{display:flex;gap:10px;margin-top:16px}.nav button{flex:1}
+table.res{width:100%;border-collapse:collapse;font-size:.95rem}table.res td,table.res th{padding:7px 4px;border-bottom:1px solid var(--line);text-align:left}
+.big{font-size:2rem;font-weight:800;color:var(--pri)}@media(prefers-color-scheme:dark){.big{color:var(--acc)}}
+.v-ref table{border-collapse:collapse;margin:8px 0;font-size:.92rem}.v-ref td,.v-ref th{border:1px solid var(--line);padding:5px 10px;text-align:center}
+footer{max-width:680px;margin:0 auto;padding:0 16px 32px;color:var(--mut);font-size:.82rem}
+
+.pick{display:block;text-decoration:none;color:inherit}.pick h2{color:var(--pri)}
+@media(prefers-color-scheme:dark){.pick h2{color:var(--acc)}}
+.go{display:inline-block;margin-top:8px;font-weight:600;color:var(--pri)}
+</style></head><body>
+<header><div class="in"><h1>Unit 4 Exam Review</h1><p>QBA 2302 Business Statistics</p><div class="bar"></div></div></header>
+<main>
+<h2 style="margin:4px 4px 8px;font-size:1.05rem">Unit 4 exam reviews</h2>
+<p style="margin:0 4px 12px;color:#555">Pick a topic. Each one has its own data and the same kinds of questions.</p>
+<a class="card pick" href="qba2302_unit4_college.html"><h2>College Life</h2>
+<p>A survey of 1,006 college students: spending, housing, and getting to campus. The questions change each time you start.</p>
+<span class="go">Start review &rarr;</span></a>
+<a class="card pick" href="qba2302_unit4_artisanroast.html"><h2>The Artisan Roast</h2>
+<p>1,006 customer visits at a craft coffee shop. The questions change each time you start.</p>
+<span class="go">Start review &rarr;</span></a>
+<a class="card pick" href="qba2302_unit4_baylorsoccer.html"><h2>Baylor Bears Women's Soccer</h2>
+<p>1,006 recorded training sessions for a women's soccer team. The questions change each time you start.</p>
+<span class="go">Start review &rarr;</span></a>
+<a class="card pick" href="marathon_training_practice_exam.html"><h2>Marathon Training</h2>
+<p>30 questions using 45 training runs and 23 tracked marathon miles. Covers Units 1 to 4 and every hypothesis test.</p>
+<span class="go">Open the exam &rarr;</span></a>
+<a class="card pick" href="baylor_womens_basketball_practice_exam.html"><h2>Baylor Women's Basketball</h2>
+<p>30 questions using a made-up 34-game season and one player's 24-game log. Covers Units 1 to 4 and every hypothesis test.</p>
+<span class="go">Open the exam &rarr;</span></a>
+<h2 style="margin:22px 4px 8px;font-size:1.05rem">Additional resources</h2>
+<a class="card pick" href="qba2302_hypothesis_testing_quiz.html"><h2>Hypothesis Testing Quiz</h2>
+<p>Match hypotheses to tests, name the tail of the test, find critical values, and pick the test and test statistic for each situation. Scored out of 10, with unlimited tries.</p>
+<span class="go">Open the quiz &rarr;</span></a>
+<div class="card"><h2>Materials</h2><div class="links">
+<a href="unit1_formula_sheet.pdf" target="_blank" rel="noopener">Unit 1 formula sheet</a>
+<a href="unit2_formula_sheet.pdf" target="_blank" rel="noopener">Unit 2 formula sheet</a>
+<a href="unit3_formula_sheet.pdf" target="_blank" rel="noopener">Unit 3 formula sheet</a>
 <a href="unit4_decision_tree.pdf" target="_blank" rel="noopener">Unit 4 decision tree</a>
 <a href="critical_values_diagram.pdf" target="_blank" rel="noopener">Critical values diagram</a>
-<a href="chi_squared_table.pdf" target="_blank" rel="noopener">Chi-squared table</a>
-<a href="unit2_formula_sheet.pdf" target="_blank" rel="noopener">Unit 2 formula sheet</a>
-<a href="unit3_formula_sheet.pdf" target="_blank" rel="noopener">Unit 3 formula sheet</a></div>
-<small>Open the workbook that matches the version you choose. Install the Data Analysis add-in from the first tab before you start.</small>
-</main></body></html>
+<a href="chi_squared_table.pdf" target="_blank" rel="noopener">Chi-squared table</a></div><div class="links" style="margin-top:12px"><b style="display:block;margin-bottom:4px">Excel workbooks for the Unit 4 reviews</b>
+<a href="unit4_workbook_college.xlsx" download>College Life workbook</a>
+<a href="unit4_workbook_artisanroast.xlsx" download>The Artisan Roast workbook</a>
+<a href="unit4_workbook_baylorsoccer.xlsx" download>Baylor Women's Soccer workbook</a></div><details class="v-ref" style="margin-top:10px"><summary><b>Cramér's V guide</b></summary>
+<p class="muted">V = √(χ² / (N × df)), where df is the number of categories minus 1. Effect size cutoffs:</p>
+<table><tr><th>df</th><th>Small</th><th>Medium</th><th>Large</th></tr><tr><td>1</td><td>0.1</td><td>0.3</td><td>0.5</td></tr><tr><td>2</td><td>0.07</td><td>0.21</td><td>0.35</td></tr><tr><td>3</td><td>0.06</td><td>0.17</td><td>0.29</td></tr><tr><td>4</td><td>0.05</td><td>0.15</td><td>0.25</td></tr><tr><td>5</td><td>0.04</td><td>0.13</td><td>0.22</td></tr></table>
+<p class="muted">Cohen's d: 0.2 small, 0.5 medium, 0.8 large.</p></details></div>
+</main><footer>Practice resources. The basketball data is made up. The marathon data comes from a Garmin export and NYRR official splits.</footer></body></html>
